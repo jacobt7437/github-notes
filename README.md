@@ -12,4 +12,4 @@ Repo is short for repository. It is essentially a project; a collection of files
 
 ## Commit
 
-Committing a file saves its changes and uploads it as a version to Git. From there, its changes can be reverted if necessary. A commit can have a message attached to it, which can give a brief overview of the changes made in that commit when reverting changes. When you commit a version, it has a specific number associated with it; this number is an ID unique to that version. That number is called a commit hash.
+Committing a file saves its changes and uploads it as a version to Git. From there, the file can be reverted to that version if neccessary. A commit can have a message attached to it, which can give a brief overview of the changes made in that commit to quickly know what was changed when reverting changes. When you commit a version, it has a specific number associated with it; this number is an ID unique to that version. That number is called a commit hash.
